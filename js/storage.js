@@ -1,0 +1,1 @@
+const KEY='cla-virtual-lab-v1';export function readStore(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return {}}}export function writeStore(patch){const state={...readStore(),...patch};localStorage.setItem(KEY,JSON.stringify(state));return state}
